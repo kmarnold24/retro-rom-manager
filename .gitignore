@@ -1,0 +1,62 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Excel files (user-generated)
+*.xlsx
+~$*.xlsx
+
+# DAT files (too large, user should download)
+*.dat
+*.xml
+
+# ROM files
+*.zip
+*.7z
+*.rar
+*.nes
+*.sfc
+*.smc
+*.bin
+
+# ROM directories
+roms/
+ROMs/
+output/
+selected/
+
+# Output files
+missing_roms.txt
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Downloaded source files (too large)
+gamelist.txt
+arcade_only.dat
+
+# Temporary files
+*.tmp
+temp/
